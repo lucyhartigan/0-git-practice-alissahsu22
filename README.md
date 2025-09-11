@@ -1,2 +1,5 @@
-# Git Practice
-A simple project to practice a few git/github workflows.  Replace the contents of this file with the contents indicated in the [instructions](./instructions.md).
+# ALISSA HSU - SWE FALL 2024 
+
+1. a [link](https://www.creativeapplications.net/member/autolume-a-no-code-ai-visual-synthesizer/) to an article or web site you find interesting related to software development/engineering (indirect relationships are ok)
+2. a paragraph or two about what you find interesting about that article
+- A lot of tech companies, like Metacreation Lab, which made this syntehsizer are pivoting/being created with AI at its core. But it's not only tech companies that are interested in AI: it's every industry, including creative/art industries which I find interesting. There are a lot of new calls for artists to demonstrate works that integrate AI or are centered around AI. So, in turn a lot of software companies are appearing marketing to these artists to make AI accessible and make artists/people more reliant on AI for not only their daily lives but also for their work which people expected to replace almost entirely. Now ML is such a bonus for artists to learn, which is it definitely did not use to be.  
